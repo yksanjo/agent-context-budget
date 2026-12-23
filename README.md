@@ -1,3 +1,5 @@
+> **Moved:** this project now lives in [agent-guard](https://github.com/yksanjo/agent-guard) as [`agent_guard.context_budget`](https://github.com/yksanjo/agent-guard/blob/main/docs/context_budget.md), with its full history. This repo is archived.
+
 # agent-context-budget
 
 Audit and trim an agent's conversation transcript against a context-window
